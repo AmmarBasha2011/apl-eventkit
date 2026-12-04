@@ -1,0 +1,20 @@
+{
+  "name": "eventkit",
+  "package": "eventkit",
+  "version": "1.0.0",
+  "title": "مكتبة eventkit — مكتبة eventkit للغة APL للغة APL",
+  "description": "مكتبة eventkit للغة APL. كلمات عربية للغة APL تلف حزمة eventkit.",
+  "entry": "eventkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eventkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eventkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eventkit"
+}
