@@ -3,7 +3,7 @@
  "package": "eventkit",
  "version": "1.0.0",
  "title": "مكتبة eventkit للغة APL",
- "description": "مكتبة eventkit للغة APL. كلمات عربية للغة APL تلف حزمة eventkit.",
+ "description": "خطوط معالجة بيانات مدفوعة بالأحداث بأسماء عربية: الانتظار والتسلسل والمؤقتات.",
  "entry": "eventkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
